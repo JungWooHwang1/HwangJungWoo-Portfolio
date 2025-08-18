@@ -53,6 +53,7 @@ button {
 .Header--transparent .Header__Button {
     color: #fff !important;
 }
+
 .Header_Content {
     width: 100%;
     max-width: 71.25rem;
@@ -67,6 +68,76 @@ button {
     display: flex;
 }
 
+@media (max-width: 992px) {
+    .Header_Nav {
+        display: none;
+    }
+}
+
+.Header_hamburger_Button {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .Header_hamburger_Button {
+        display: block;
+        color: #fff;
+    }
+
+    .Header:not(.Header--transparent) .Header_hamburger_Button {
+        color: #222 !important;
+    }
+
+    .Header_Dropdown {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #fff;
+        box-shadow: 0 4px 0 0 rgba(0, 0, 0, 0.13);
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-width: 160px;
+        padding: 0.5rem 0;
+        z-index: 100;
+        animation: dropdownFade 0.4s;
+    }
+
+    @keyframes dropdownFade {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .Header_Dropdown .Header_Nav_Button {
+        color: #222;
+        background: none;
+        border: none;
+        text-align: left;
+        padding: 0.8rem 1.5rem;
+        font-size: 1rem;
+        font-weight: 500;
+        width: 100%;
+        transition: background 0.15s;
+    }
+
+    .Header_Dropdown .Header_Nav_Button:hover {
+        background: #f5f5f5;
+        color: hsla(0, 72%, 40%, 0.7);
+        
+    }
+}
+@media (min-width: 993px) {
+    .Header_Dropdown {
+        display: none !important;
+    }
+}
 
 .Header_Nav_Button {
     padding: 0 1rem;
@@ -77,4 +148,46 @@ button {
 
 .Header_Nav_Button:hover {
     border-color: #333;
+}
+
+.Header_Dropdown {
+    position: absolute;
+    top: 100%;
+    background: #fff;
+    box-shadow: 0 4px 0 0 rgba(0, 0, 0, 0.13);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 160px;
+    padding: 0.5rem 0;
+    z-index: 100;
+    animation: dropdownFade 0.4s;
+}
+
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.Header_Dropdown .Header_Nav_Button {
+    color: #222;
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    width: 100%;
+    transition: background 0.15s;
+}
+
+.Header_Dropdown .Header_Nav_Button:hover {
+    background: #f5f5f5;
 }

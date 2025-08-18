@@ -46,11 +46,13 @@ export default function Project() {
                         summaryTitle="나만의 포트폴리오 웹 사이트"
                         details={[
                             "나만의 포트폴리오 사이트 개발",
+                            "이미지 캐러셀 기능 구현"
                         ]}
-                        url="https://hwangjungwoo-portfolio.web.app/"
+                        url="https://hwangjungwoo-portfolio.web.app/"       
+                        showurl = "https://hwangjungwoo-portfolio.web.app/"
                         technologies="React, Firebase"
                         readmeUrl="https://raw.githubusercontent.com/JungWooHwang1/HwangJungWoo-portfolio/master/README.md"
-                        
+                        images={[back1, back2]}
                     />
 
 

@@ -16,9 +16,14 @@
 }
 
 .Career_company_logo {
-
+    position: absolute;
     padding-left: 3rem;
+}
 
+@media (max-width: 576px) {
+    .Career_company_logo {
+        position: relative;
+    }
 }
 
 .Career_company_logo-wrapper {
@@ -33,21 +38,36 @@
     border-radius: 100%;
 }
 
-.Career_company_background {}
-
-.Career_company_background-wrapper {
-    display: absolute;
+.Career_company_background {
+    position: relative;
     width: 100%;
     height: 35vh;
+    align-items: center;
+    margin-top: 7rem;
     background-color: #fff;
-
     border: 1px solid #ccc;
+    z-index: -100;
+}
+
+@media (max-width: 576px) {
+    .Career_company_background {
+        display: none;
+    }
+}
+
+.Career_company_background-wrapper {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-size: cover;
 }
 
 .Career_company_details {
-    padding-bottom: 4rem;
-    padding-top: 3rem;
-    padding-left: 3rem;
+    padding: 3rem;
 }
 
 .Career_company_name {
@@ -56,7 +76,53 @@
     font-size: 1.5rem;
 }
 
-.Career_company_period{
-   padding-bottom: 1rem;
-   color: #6c757d;
+.Career_company_period {
+    padding-bottom: 1rem;
+    color: #6c757d;
+}
+
+.Career_company_roles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    padding-bottom: 2rem;
+}
+
+.Career_company_role {
+    padding: .25rem .75rem;
+    background-color: #222;
+    border-radius: .5rem;
+    font-size: .875rem;
+    color: #fff;
+}
+
+.Career_company_works {
+    display: flex;
+    flex-direction: column;
+}
+
+.Career_company_work {
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #ccc;
+    word-break: keep-all;
+}
+
+.Career_work_title {
+    padding-left: .75rem;
+    margin-bottom: .5rem;
+    border-left: 4px solid #222;
+    font-weight: 700;
+    color: #222;
+}
+
+.Career_work_period {
+    padding-bottom: .5rem;
+    font-size: .875rem;
+    color: #6c757d;
+}
+
+.Career_work_description {
+    font-size: .875rem;
+
 }

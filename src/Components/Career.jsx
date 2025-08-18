@@ -1,5 +1,8 @@
 import { GoLink } from "react-icons/go";
 import "../CSS/Career.css";
+import CareerCard from "../common/CareerCard";
+import back1 from "../img/back1.jpg";
+import back2 from "../img/back2.jpg";
 
 export default function Career() {
     return (
@@ -19,27 +22,28 @@ export default function Career() {
                             color: "black"
                         }} />
                     </button>
-
                 </div>
-                <div className="Career_companies">
-                    <div className="Career_company">
-                        <div className="Career_company_logo">
-                            <div className="Career_company_logo-wrapper">
-                                <img></img>
-                            </div>
-                        </div>
-                        <div className="Career_company_background">
-                            <div className="Career_company_background-wrapper">
-                               
-                            </div>
-                        </div>
-                        <div className="Career_company_details">
-                            <h4 className="Career_company_name">Company Name</h4>
-                            <p className="Career_company_period">2025.08</p>
-                        </div>
-                    </div>
 
-                </div>
+                <CareerCard
+                    logoimg
+                    backgroundimg
+                    companyname="I don't have a career yet"
+                    companyperiod="2025.08"
+                    companyroles={["Role 1", "Role 2"]}
+                    companyworks={[
+                        {
+                            title: "Work Title 1",
+                            period: "2025.01 - 2025.06",
+                            description: "Description of work 1."
+                        },
+                        {
+                            title: "Work Title 2",
+                            period: "2025.01 - 2025.06",
+                            description: "Description of work 2."
+                        }
+                    ]}
+                />
+
             </div>
         </section>
     )

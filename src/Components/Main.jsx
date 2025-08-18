@@ -63,7 +63,7 @@ export default function Main() {
             )}
           </h1>
           <h2 className="ProfileIntro_Subtitle">
-            안녕하세요! <br /> 프론트엔드 개발자 <br /> 황정우입니다.
+            안녕하세요! <br /> FE 신입 개발자 <br /> 황정우입니다.
           </h2>
         </div>
       </div>

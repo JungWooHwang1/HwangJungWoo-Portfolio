@@ -72,6 +72,7 @@ export default function ProjectItem({
     summaryTitle,
     details,
     url,
+    showurl,        //겉으로 보여지는 주소
     technologies,
     readmeUrl,      // 이 값에 RAW README.md 주소를 전달
     backImage,
@@ -120,12 +121,13 @@ export default function ProjectItem({
                             ))}
                         </ul>
                     </div>
-                    <div className="ProjectDetails_url">{url}</div>
                     <div className="ProjectDetails_Technologies">{technologies}</div>
                 </div>
             </div>
             <div className="Project_Detail_Back">
+                
                 <div className="Project_Detail_Back_ImageWrapper">
+                    
                     {images && images.length > 0 ? (
                         <img
                             src={images[0]}
@@ -146,6 +148,7 @@ export default function ProjectItem({
                         )
                     )}
                 </div>
+                <a className="ProjectDetails_url" href={url}>{showurl}</a>
                 <div className="ProjectDetails_btn-container">
                     <button
                         type="button"
