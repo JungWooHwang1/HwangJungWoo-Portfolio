@@ -6,15 +6,6 @@ export default function Header() {
     const [isTop, setIsTop] = useState(true);
     const [dropdownOpen, setDropdownOpen] = useState(false);
 
-    // 스크롤 위치에 따라 헤더의 배경색 변경
-    useEffect(() => {
-        const onScroll = () => {
-            setIsTop(window.scrollY < 10);
-        };
-        window.addEventListener("scroll", onScroll);
-        return () => window.removeEventListener("scroll", onScroll);
-    }, []);
-
     // 드롭다운 외부 클릭 시 닫기
     useEffect(() => {
         if (!dropdownOpen) return;
@@ -35,6 +26,19 @@ export default function Header() {
         }
         setDropdownOpen(false); // 메뉴 클릭 시 닫기
     }
+
+    // 스크롤 위치에 따라 헤더의 배경색 변경
+    useEffect(() => {
+        const onScroll = () => {
+            setIsTop(window.scrollY < 10);
+        };
+        window.addEventListener("scroll", onScroll);
+        return () => window.removeEventListener("scroll", onScroll);
+    }, []);
+
+
+
+
 
     return (
         <div className={`Header${isTop ? " Header--transparent" : ""}`}>

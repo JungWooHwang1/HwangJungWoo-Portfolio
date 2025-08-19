@@ -28,7 +28,7 @@ function ImageCarouselModal({ images, currentIdx, onClose }) {
             background: "rgba(0,0,0,0.7)", zIndex: 9999, display: "flex", alignItems: "center", justifyContent: "center"
         }}>
             <div className="ImageCarouselModal_Content" onClick={e => e.stopPropagation()} style={{
-                position: "relative", width: "80%", height: "80%", background: "#222", borderRadius: "1rem", padding: "1rem", display: "flex", justifyContent: "center", alignItems: "center",
+                position: "relative", width: "80%", height: "90%", background: "#222", borderRadius: "1rem", padding: "1rem", display: "flex", justifyContent: "center", alignItems: "center",
             }}>
                 <button onClick={prev} style={{
                     width: "10%", left: "-3rem", top: "50%", transform: "translateY(-50%)", display: "flex", justifyContent: "center", alignItems: "center",
@@ -36,10 +36,10 @@ function ImageCarouselModal({ images, currentIdx, onClose }) {
                 }}>&lt;
                 </button>
                 <img src={images[idx]} alt={`carousel-${idx}`} style={{
-                    width: "100%", height: "80%", maxWidth: "80%", maxHeight: "70vh", borderRadius: "1rem", boxShadow: "0 4px 24px rgba(0,0,0,0.3)", objectFit: "cover"
+                    width: "100%", height: "90%", maxWidth: "80%", maxHeight: "90vh", borderRadius: "1rem", boxShadow: "0 4px 24px rgba(0,0,0,0.3)", objectFit: "cover"
                 }} />
                 <button onClick={next} style={{
-                      width: "10%", right: "-3rem", top: "50%", transform: "translateY(-50%)", display: "flex", justifyContent: "center", alignItems: "center",
+                    width: "10%", right: "-3rem", top: "50%", transform: "translateY(-50%)", display: "flex", justifyContent: "center", alignItems: "center",
                     fontSize: "3.5rem", background: "none", border: "none", color: "#fff", cursor: "pointer"
                 }}>&gt;</button>
                 <button onClick={onClose} style={{
@@ -125,9 +125,9 @@ export default function ProjectItem({
                 </div>
             </div>
             <div className="Project_Detail_Back">
-                
+
                 <div className="Project_Detail_Back_ImageWrapper">
-                    
+
                     {images && images.length > 0 ? (
                         <img
                             src={images[0]}
